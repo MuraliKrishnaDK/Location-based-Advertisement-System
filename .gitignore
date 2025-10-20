@@ -1,0 +1,37 @@
+# Ignore database configuration with sensitive credentials
+# Note: config.php is currently tracked, consider creating config.example.php
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# PHP specific
+*.cache
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Uploads directory (if you add file upload functionality)
+uploads/
+temp/
+
